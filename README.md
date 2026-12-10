@@ -1,6 +1,6 @@
 <div align="center">
 
-# Arwa Yemeni Coffee
+# Arwa Yemeni Coffee 2.0
 
 ### A little slower. A little closer.
 
